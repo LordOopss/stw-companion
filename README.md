@@ -19,13 +19,15 @@ Los nombres de recursos, esquemas, regiones y misiones se mantienen en inglés p
 
 ## Explora la herramienta
 
+Cada módulo dispone de su propia página, navegación lateral y vistas interactivas, con una identidad cromática diferenciada.
+
 | Módulo | Qué encontrarás |
 | --- | --- |
-| [Mission Radar](https://lordoopss.github.io/stw-companion/#daily) | Rotación diaria, filtros por región, Power Level, dificultad y recompensas; misiones recomendadas y seguimiento local. |
-| [Resource Atlas](https://lordoopss.github.io/stw-companion/#ingredientes) | Atlas visual de ingredientes, niveles de estrellas, fuentes de obtención, biomas, usos y rutas de farmeo. |
-| [Progression Resources](https://lordoopss.github.io/stw-companion/#recursos) | Materiales de evolución, PERK-UP!, RE-PERK!, Flux, supercargadores, monedas y recursos de progresión. |
-| [Solo SSD Guide](https://lordoopss.github.io/stw-companion/#tutorial) | Preparación, túneles de trampas, esquemas prioritarios, ventajas, héroes, armas y estrategias por región. |
-| [Sources](https://lordoopss.github.io/stw-companion/#fuentes) | Fuentes de consulta, enlaces a bases de datos y referencias del juego. |
+| [Mission Radar](https://lordoopss.github.io/stw-companion/) | Rotación diaria, filtros por región, Power Level, dificultad y recompensas; misiones recomendadas y seguimiento local. |
+| [Resource Atlas](https://lordoopss.github.io/stw-companion/ingredientes.html) | Atlas visual de ingredientes, niveles de estrellas, fuentes de obtención, biomas, usos y rutas de farmeo. |
+| [Progression Resources](https://lordoopss.github.io/stw-companion/recursos.html) | Materiales de evolución, PERK-UP!, RE-PERK!, Flux, supercargadores, monedas y recursos de progresión. |
+| [Solo SSD Guide](https://lordoopss.github.io/stw-companion/defensa.html) | Preparación, túneles de trampas, esquemas prioritarios, ventajas, héroes, armas y estrategias por región. |
+| [Sources](https://lordoopss.github.io/stw-companion/fuentes.html) | Fuentes de consulta, enlaces a bases de datos y referencias del juego. |
 
 ## Mission Radar
 
@@ -91,7 +93,12 @@ Abre http://localhost:8000/. Para descargar una rotación nueva manualmente, eje
 
 ```text
 stw-companion/
-├── index.html                 # Interfaz, catálogo y tutorial
+├── index.html                 # Mission Radar
+├── ingredientes.html          # Catálogo, atlas y biomas
+├── recursos.html              # Progresión y farmeo
+├── defensa.html               # Guía SSD en solitario
+├── fuentes.html               # Referencias y créditos
+├── app.css                    # Sistema visual compartido
 ├── rotation.json              # Datos de respaldo del radar
 ├── manifest.webmanifest       # Configuración PWA
 ├── sw.js                      # Service worker y caché
